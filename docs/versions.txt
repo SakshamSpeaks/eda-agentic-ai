@@ -1,0 +1,8 @@
+Tool versions used in this project
+===================================
+Yosys       : 0.69+276
+OpenROAD    : 26Q2-1164-g08f67ee5ec
+KLayout     : 0.30.12
+ORFS commit : 4377d4234^
+Platform    : nangate45
+Ubuntu      : 22.04.5 LTS (jammy)
