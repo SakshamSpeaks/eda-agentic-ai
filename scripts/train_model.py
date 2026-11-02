@@ -2,8 +2,8 @@
 Phase 2: Baseline ML models for timing and congestion prediction.
 
 Strategy:
-- Train on gcd runs (19 rows)
-- Test on ibex runs (20 rows)
+- Train on gcd runs (85 rows)
+- Test on ibex runs (109 rows)
 - Cross-design generalisation test
 
 Targets (regression):  wns, tns, power_total_w, core_area_um2
