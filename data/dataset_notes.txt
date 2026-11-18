@@ -1,0 +1,7 @@
+ibex buffer: 31 non-critical cells (slack>=0) gain more than 1 ps.
+Cause: their output nets feed critical cells downstream.
+Decision: kept in dataset. Flag with cell_slack>=0 during analysis.
+
+ibex buffer: 30 of 1610 nets have different labels for BUF_X2 vs BUF_X4.
+Cause: real physics, one buffer size reduces load enough to help, the other does not.
+Decision: kept as separate rows. This is useful signal for the model.
