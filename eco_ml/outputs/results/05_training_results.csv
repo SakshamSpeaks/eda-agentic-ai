@@ -1,0 +1,9 @@
+model,experiment,label,cv_pr_auc,test_pr_auc
+baseline_logreg,A,y_help,0.1111,0.1304
+xgboost_optuna,A,y_help,0.217,0.1265
+baseline_logreg,A,y_strong,0.0652,0.051
+xgboost_optuna,A,y_strong,0.1777,0.0774
+baseline_logreg,B,y_help,0.4082,0.0986
+xgboost_optuna,B,y_help,0.7302,0.1152
+baseline_logreg,B,y_strong,0.4081,0.0596
+xgboost_optuna,B,y_strong,0.8687,0.055

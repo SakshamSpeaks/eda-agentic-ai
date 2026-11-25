@@ -1,0 +1,8 @@
+Shape: (16072, 25)
+Designs: ['gcd', 'ibex']
+Run IDs: ['gcd_p0.38', 'gcd_p0.41', 'gcd_p0.44', 'gcd_p0.47', 'ibex_tight', 'gcd_buf_p0.38', 'gcd_buf_p0.41', 'gcd_buf_p0.44', 'gcd_buf_p0.47', 'ibex_buf']
+Missing:
+               missing_count  missing_pct
+cell_slack                17         0.11
+n_loads_moved          10179        63.33
+n_crit_loads           10179        63.33
